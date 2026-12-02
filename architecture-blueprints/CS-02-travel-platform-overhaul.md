@@ -2,7 +2,7 @@
 **Client:** High-Growth Experiential Travel Company (Leading Adventure & Group Travel Platform)  
 **Company:** Quaapton AI Solutions Pvt. Ltd.  
 **Timeline:** 2025  
-**Role:** Co-Founder & Chief Technology Officer (CTO)  
+**Role:** AI Solution Architect  
 **Status:** In Production  
 
 ---

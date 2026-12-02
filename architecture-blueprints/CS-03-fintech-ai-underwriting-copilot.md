@@ -2,7 +2,7 @@
 **Domain:** Fintech / Commercial Lending & SME Credit  
 **Company:** Quaapton AI Solutions Pvt. Ltd.  
 **Timeline:** 2026  
-**Role:** Co-Founder & Chief Technology Officer (CTO)  
+**Role:** AI Solution Architect 
 **Status:** In Production  
 
 ---

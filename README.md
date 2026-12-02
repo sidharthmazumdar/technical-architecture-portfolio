@@ -7,7 +7,7 @@
 ---
 
 ## Executive Overview
-This portfolio documents production-grade architectural blueprints, Architectural Decision Records (ADRs), and technical governance standards developed across 14+ years of systems engineering. The architectures showcased here span retail tech, Tier-1 capital markets and open banking and executive startup delivery as Co-Founder & CTO at Quaapton AI Solutions.
+This portfolio documents production-grade architectural blueprints, Architectural Decision Records (ADRs), and technical governance standards developed across 14+ years of systems engineering. The architectures showcased here span retail tech, Tier-1 capital markets and open banking and executive startup delivery as AI Solution Architect at Quaapton AI Solutions.
 
 Every case study follows the **C4 Architectural Modeling Standard** (Context, Container, Component, Code/Sequence) with runnable Mermaid.js diagrams, concrete operational trade-offs, security compliance boundaries (GDPR, BaFin/PSD2), and FinOps optimization metrics, strictly reflecting the technology state-of-the-art at the time of execution.
 
