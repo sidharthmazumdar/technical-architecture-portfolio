@@ -1,8 +1,6 @@
 # Enterprise Systems & AI Architecture Portfolio
 **Author:** Sidharth Mazumdar  
-**Target Roles:** Principal Software Architect | AI Solution Architect | AI Software Architect  
 **Focus Areas:** Distributed Systems, Event-Driven Architecture, High-Throughput Java/Spring Boot Platforms, Production AI & Governance  
-**Location:** Noida (NCR), India 
 
 ---
 
