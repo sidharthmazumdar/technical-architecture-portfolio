@@ -30,10 +30,3 @@ Every case study follows the **C4 Architectural Modeling Standard** (Context, Co
 ```
 
 ---
-
-## Architectural Principles & Core Tenets
-
-1. **Era-Accurate Pragmatism over Trend Chasing:** Systems are designed using proven, secure technologies appropriate to their operating constraints and regulatory reality.
-2. **Deterministic FinOps & Latency Governance:** AI and cloud capabilities must justify their unit economics. Model inference, vector storage, and cross-AZ data transfers must be gated by caching tiers, quantization optimizations, and budgeted p99 SLAs.
-3. **Decoupled Asynchrony & Zero Cross-Domain Contamination:** Bounded contexts (DDD) maintain strict separation of concerns. Cross-domain data propagation is asynchronous via partitioned event streams (Kafka), preventing synchronous cascading failures.
-4. **European Regulatory Compliance by Design:** Architectures handling EU customer or financial data strictly adhere to GDPR (automated right-to-erasure / tombstoning), BaFin/PSD2 security standards (mTLS, OIDC, strict audit logs), and the EU AI Act (human-in-the-loop auditability).
